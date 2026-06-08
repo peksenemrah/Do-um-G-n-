@@ -1,0 +1,6 @@
+{
+  "name": "Okul Personel Doğum Günü Takibi",
+  "description": "Okul personelinin doğum günlerini takip eden, bildirimleri gösteren ve kişiselleştirilmiş WhatsApp kutlama kartları / mesajları hazırlayan mobil uyumlu uygulama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
